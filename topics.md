@@ -3755,6 +3755,7 @@
 
 ## others 
 
+- [TimoKropp/OPENCHESSBOARD_WiFi](https://github.com/TimoKropp/OPENCHESSBOARD_WiFi) - 
 - [shinyobjectz/raea-films](https://github.com/shinyobjectz/raea-films) - The films made in raea, as source: each project's code (Apache-2.0), with its media for any raea account at media.raea.io
 - [nullmoth/daisy](https://github.com/nullmoth/daisy) - Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.
 - [KosinskiLab/mosaic](https://github.com/KosinskiLab/mosaic) - Analyze and model biomembranes from 3D structural data.
