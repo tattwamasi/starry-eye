@@ -2163,6 +2163,7 @@
 
 ## TypeScript 
 
+- [get-bb/bb](https://github.com/get-bb/bb) - The agent IDE that builds itself
 - [thesysdev/openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI
 - [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
 - [shinyobjectz/raea-films](https://github.com/shinyobjectz/raea-films) - The films made in raea, as source: each project's code (Apache-2.0), with its media for any raea account at media.raea.io
@@ -2328,7 +2329,7 @@
 - [aphex/vite-plugin-ngrok](https://github.com/aphex/vite-plugin-ngrok) - A Vite plugin for seamless integration with ngrok, allowing you to easily share your local development server with anyone, anywhere.
 - [unplugin/unplugin-auto-import](https://github.com/unplugin/unplugin-auto-import) - Auto import APIs on-demand for Vite, Webpack and Rollup
 - [nanostores/nanostores](https://github.com/nanostores/nanostores) - A tiny (340 bytes) state manager for React/RN/Preact/Vue/Svelte with many atomic tree-shakable stores
-- [ocavue/transition-theme-toggle](https://github.com/ocavue/transition-theme-toggle) - Toggle between light and dark themes with animated transitions
+- [ocavue/transition-theme](https://github.com/ocavue/transition-theme) - Toggle between light and dark themes with animated transitions
 - [ocavue/astrobook](https://github.com/ocavue/astrobook) - Minimal Storybook alternative
 - [shikijs/shiki](https://github.com/shikijs/shiki) - A beautiful yet powerful syntax highlighter
 - [tamagui/tamagui](https://github.com/tamagui/tamagui) - Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler.
